@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "ChemiTech - GNN benchmark for aqueous solubility"
+message: "If you use this software or its results, please cite the paper below."
+type: software
+authors:
+  - given-names: Fabrizio
+    family-names: Sanchez
+    affiliation: "Universidad Peruana de Ciencias Aplicadas (UPC)"
+    email: U202213652@upc.edu.pe
+  - given-names: Rubén
+    family-names: Mallma
+    affiliation: "Universidad Peruana de Ciencias Aplicadas (UPC)"
+    email: U202214234@upc.edu.pe
+  - given-names: Vicky
+    family-names: Huillca
+    affiliation: "Universidad Peruana de Ciencias Aplicadas (UPC)"
+    email: PCSIVHUI@upc.edu.pe
+repository-code: "https://github.com/RubDaShen/gnn-models-benchmarking"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Graph Neural Networks for Molecular Property Prediction in a 3D Mobile Application for Learning Atomic Interactions"
+  collection-title: "Proceedings of CIIS 2026, 9th International Conference on Systems Engineering"
+  year: 2026
+  authors:
+    - given-names: Fabrizio
+      family-names: Sanchez
+    - given-names: Rubén
+      family-names: Mallma
+    - given-names: Vicky
+      family-names: Huillca

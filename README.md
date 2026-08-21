@@ -48,8 +48,8 @@ Two caveats worth reading before reusing these numbers:
 ## Reproducing
 
 ```bash
-git clone <this repository>
-cd chemitech-gnn-benchmark
+git clone https://github.com/RubDaShen/gnn-models-benchmarking.git
+cd gnn-models-benchmarking
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
@@ -151,3 +151,20 @@ table above.
 ```
 
 ---
+
+## Citing
+
+If you use this code or these results, please cite the paper. See `CITATION.cff`.
+
+## License
+
+The code in this repository is released under the MIT License — see `LICENSE`.
+
+Two things the license does **not** cover:
+
+- **The dataset.** AqSolDB is distributed by its own authors under their own terms
+  and is not redistributed here. The result files under `resultados_benchmark/`
+  contain SMILES strings derived from it, and are shared on the same attribution
+  basis; cite Sorkun et al. (2019) if you reuse them.
+- **The paper.** Copyright in the CIIS 2026 article is governed by the ACM
+  publication agreement, not by this license.
