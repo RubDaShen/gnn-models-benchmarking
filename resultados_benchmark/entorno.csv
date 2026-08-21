@@ -1,0 +1,9 @@
+,0
+python,3.12.10
+torch,2.13.0+cpu
+torch_geometric,2.8.0.post1
+rdkit,2026.03.5
+deepchem,2.5.0
+scikit-learn,1.9.0
+cuda_disponible,False
+hilos_torch,24

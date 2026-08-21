@@ -4,8 +4,8 @@ import os
 
 import pandas as pd
 
-from config.config import Config
-from load.config.values import _SMILES_ALIASES, _TARGET_ALIASES
+from app.config.config import Config
+from app.load.config.values import _SMILES_ALIASES, _TARGET_ALIASES
 
 
 def _normalize_columns(df: pd.DataFrame) -> pd.DataFrame:

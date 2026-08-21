@@ -42,11 +42,11 @@ from typing import Sequence
 
 import pandas as pd
 
-from config.config import Config, smoke_config
-from featurizer.featurizer import featurize_dataset
-from load.utils.functions import load_dataset
-from report.methods import environment_record, summarize, describe_split
-from train.core.train_methods import train_gnn, train_rf, measure_featurization
+from app.config.config import Config, smoke_config
+from app.featurizer.featurizer import featurize_dataset
+from app.load.utils.functions import load_dataset
+from app.report.methods import environment_record, summarize, describe_split
+from app.train.core.train_methods import train_gnn, train_rf, measure_featurization
 
 warnings.filterwarnings("ignore")
 os.environ.setdefault("TF_CPP_MIN_LOG_LEVEL", "3")  # silence TensorFlow logs

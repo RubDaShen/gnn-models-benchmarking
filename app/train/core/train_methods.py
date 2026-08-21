@@ -14,10 +14,10 @@ from sklearn.ensemble import RandomForestRegressor
 from torch.nn import functional as F
 from torch_geometric.loader import DataLoader
 
-from config.config import Config
-from featurizer.featurizer import Featurized
-from train.utils.functions import set_seed, _metrics
-from model.gnn import GNN
+from app.config.config import Config
+from app.featurizer.featurizer import Featurized
+from app.train.utils.functions import set_seed, _metrics
+from app.model.gnn import GNN
 
 
 def train_gnn(conv_type: str, train_set, valid_set, test_set, in_dim: int,

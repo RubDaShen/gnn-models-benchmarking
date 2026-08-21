@@ -5,7 +5,7 @@ import sys
 import pandas as pd
 import torch
 
-from featurizer.featurizer import Featurized
+from app.featurizer.featurizer import Featurized
 
 
 def environment_record() -> dict:

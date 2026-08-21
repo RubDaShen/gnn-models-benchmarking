@@ -10,7 +10,7 @@ from rdkit.Chem import rdFingerprintGenerator
 from rdkit.Chem.Scaffolds import MurckoScaffold
 from torch_geometric.data import Data
 
-from config.config import Config
+from app.config.config import Config
 
 
 @dataclass

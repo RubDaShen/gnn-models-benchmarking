@@ -4,7 +4,7 @@ import torch
 from torch.nn import BatchNorm1d, Linear, functional as F
 from torch_geometric.nn import GCNConv, SAGEConv, GATConv, global_mean_pool
 
-from config.config import Config
+from app.config.config import Config
 
 
 class GNN(torch.nn.Module):
