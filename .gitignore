@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Dataset: not redistributed, see README
+dataset/*.csv
+
+# Local runs. The published outputs are committed explicitly with `git add -f`.
+resultados_benchmark/*
+!resultados_benchmark/entorno.csv
+!resultados_benchmark/resultados_crudos.csv
+!resultados_benchmark/resultados_resumen.csv
+!resultados_benchmark/predicciones_test.csv
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store

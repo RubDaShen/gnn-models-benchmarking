@@ -1,0 +1,13 @@
+# Versions behind the published results (Python 3.11.9).
+# Accuracy reproduces exactly with these; timings depend on your machine.
+torch
+torch-geometric
+rdkit
+deepchem
+scikit-learn
+numpy
+pandas
+
+# Note: install the CPU build of PyTorch. The benchmark measures CPU latency on
+# purpose, because that is what the production backend uses.
+#   pip install torch==2.12.1 --index-url https://download.pytorch.org/whl/cpu
