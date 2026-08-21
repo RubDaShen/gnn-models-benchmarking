@@ -151,11 +151,3 @@ table above.
 ```
 
 ---
-
-## Citing
-
-If you use this code or these results, please cite the paper. See `CITATION.cff`.
-
-## License
-
-See `LICENSE`.
